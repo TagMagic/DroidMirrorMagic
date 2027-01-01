@@ -878,7 +878,7 @@ a {
   width: 30px;
   height: 2px;
   border-right: 5px;
-  background-color: #232323;
+  background-color: #ba0000;
 }
 .cid-vFdUkEh7d9 button.navbar-toggler .hamburger span:nth-child(1) {
   top: 0;
@@ -1102,7 +1102,7 @@ a {
   color: #ba0000 !important;
 }
 .cid-vFdiLSiszz {
-  padding-top: 4rem;
+  padding-top: 6rem;
   padding-bottom: 4rem;
   background-color: #232323;
 }
@@ -1440,24 +1440,6 @@ a {
 }
 .cid-vFm8SRohR8 .mbr-section-title {
   color: #ffffff;
-}
-.cid-vFm5WVDTPO {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-  background-image: url("../../../assets/images/darkwoodbg.jpg");
-}
-.cid-vFm5WVDTPO .mbr-section-title {
-  color: #ffa600;
-  text-align: center;
-}
-.cid-vFm5WVDTPO .mbr-text,
-.cid-vFm5WVDTPO .mbr-section-btn {
-  color: #05386b;
-  text-align: center;
-}
-.cid-vFm5WVDTPO .mbr-section-subtitle {
-  color: #ffa600;
-  text-align: center;
 }
 .cid-vFdlx0lTnH {
   padding-top: 2rem;
